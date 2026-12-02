@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "your.server.ip",
+    "ip": "dedend.mcsh.gg",
     "port": 25565,
     "version": "",
     "connect-timeout-ms": 90000
