@@ -1,0 +1,19 @@
+{
+  "name": "crimemc-24-7-bot",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Configurable Mineflayer connection bot with health dashboard and safe reconnect handling.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "express": "4.18.1",
+    "minecraft-data": "3.103.0",
+    "mineflayer": "4.34.0"
+  }
+}

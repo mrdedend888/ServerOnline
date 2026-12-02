@@ -1,0 +1,33 @@
+{
+  "name": "CrimeMC 24/7 Bot",
+  "bot-account": {
+    "username": "ServerOnline",
+    "password": "",
+    "type": "offline"
+  },
+  "server": {
+    "ip": "your.server.ip",
+    "port": 25565,
+    "version": "",
+    "connect-timeout-ms": 90000
+  },
+  "utils": {
+    "auto-auth": {
+      "enabled": false,
+      "password": "",
+      "fallbackLogin": false
+    },
+    "anti-afk": {
+      "enabled": false,
+      "swing-arm": false,
+      "interval": 120000
+    },
+    "chat-log": true,
+    "auto-reconnect": true,
+    "auto-reconnect-delay": 15000,
+    "max-reconnect-delay": 120000
+  },
+  "dashboard": {
+    "port": 5000
+  }
+}
